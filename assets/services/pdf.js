@@ -1,5 +1,5 @@
 /**
- * pdf.js — EcoVerta v7
+ * pdf.js — EcoVertaConsul't v7
  * Export HTML d'impression avec :
  *  - Tableau avant/après par bâtiment (état actuel vs état projeté)
  *  - Comparatif 3 scénarios par site
@@ -184,8 +184,8 @@ function buildHtml(project, auditResult) {
 
   const HERO = `<div class="hero">
     <div class="hero__bar"></div>
-    <div class="hero__badge">● EcoVerta Audit · Rapport Décret Tertiaire</div>
-    <h1>${p.meta?.projectName||'Rapport Audit Energétique'}</h1>
+    <div class="hero__badge">● EcoVertaConsul't · Synthèse</div>
+    <h1>${p.meta?.projectName||'Synthèse simulation économies d'énergie'}</h1>
     <div class="hero__sub">Horizon ${p.meta?.horizon||'2030'} · Généré le ${F.date()}</div>
     <hr class="hero__sep">
     <div class="hero__contact">${[ct.firstName+' '+ct.lastName,ct.company,ct.email].filter(Boolean).join(' · ')}</div>
@@ -389,7 +389,7 @@ function buildHtml(project, auditResult) {
   }).join('');
 
   const FOOTER = `<div class="doc-footer">
-    <div><span class="brand">EcoVerta</span> · contact@ecovertaconsult.com · www.ecovertaconsult.com</div>
+    <div><span class="brand">EcoVertaConsul't</span> · contact@ecovertaconsult.com · www.ecovertaconsult.com</div>
     <div>Document indicatif — non contractuel · ${F.date()}</div>
   </div>`;
 
